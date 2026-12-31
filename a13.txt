@@ -1,6 +1,6 @@
-21
-9.11
-Ariane-9.11.apk
-11498811
-1910bc5defe07964feec8ed44f86fd01beb244be5a0069e76cfe2a4fbb7c51fb
-Je crée des fichiers Word, Excel et PDF, et je les joins à un mail avec ton accord. « Ouvre mon espace candidatures » ouvre tes pages dans Chrome. Trois méthodes en plus : lancer une appli, interface, reels.
+22
+9.12
+Ariane-9.12.apk
+11502907
+918000e8d5031e89e5cc0e9b0f1db471a2931963dad722875b127238471cf2bd
+Ariane commence à parler dès la première phrase, au lieu d'attendre toute la réponse.

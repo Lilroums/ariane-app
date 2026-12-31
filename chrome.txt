@@ -1,6 +1,6 @@
-5
-2.4
+6
+2.5
 Ariane-in-Chrome.zip
-69517
-43c64a92ae7a92659f8edeb3c2cf8d91876ba11606a3309207e98971f91adae9
-Réponses affichées au fil de l'eau, attentes plus courtes et une IA gratuite plus forte, Gemini Helium.
+72094
+dcc79cd3a431578d9a8e10bc3985380119c8038e32f7368c359a5d763e9828a1
+Ariane voit enfin toute la page, l'écran et ce que contiennent les champs. Réponses plus complètes, et les modèles les plus forts d'abord.
