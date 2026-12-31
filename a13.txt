@@ -1,6 +1,6 @@
-13
-9.3
-Ariane-9.3.apk
-11285688
-5a690c46e62d1fe90c40e34527ab3f846a8bbce167f920dcecc1ee36ce8cbe18
-Je comprends mieux ce que tu dis, si tu actives l'écoute précise dans mes réglages.
+14
+9.4
+Ariane-9.4.apk
+11293880
+72de9e126f88ba72b3c14c87e91e56240bf7a2e8efe59666ea67e14c0ab2bc1c
+Je connais la météo, et je peux avoir un cerveau en ligne gratuit. Regarde mes réglages.
