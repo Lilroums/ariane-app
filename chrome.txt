@@ -1,6 +1,6 @@
-4
-2.3
+5
+2.4
 Ariane-in-Chrome.zip
-70990
-f3fa1067d66afe9490838961485faa9e96f77120e032af1d172094c218701e36
-Réponses affichées au fil de l'eau, attentes plus courtes, Sonnet 5.6 en option avec un plafond.
+69517
+43c64a92ae7a92659f8edeb3c2cf8d91876ba11606a3309207e98971f91adae9
+Réponses affichées au fil de l'eau, attentes plus courtes et une IA gratuite plus forte, Gemini Helium.
