@@ -1,6 +1,6 @@
-18
-9.8
-Ariane-9.8.apk
-11433215
-9f56781888120b1597a699b0ae4e789d28db3b5c06caddaf86591ab035604ed4
-Réveils, minuteurs, rappels, musique et plusieurs demandes d'un coup. Je cherche sur Internet et je garde une copie de secours chiffrée : règle-la dans Réglages, Copie de secours.
+19
+9.9
+Ariane-9.9.apk
+11461947
+005b0c1ddb52eba49dca172a263910c55084a6e9c0e62f4a8f660992ca1c45d4
+Je navigue sur les sites et je remplis les formulaires avec ta fiche, toujours avec ton oui avant d'envoyer. Je croise l'avis de plusieurs IA. Trajets, Drive et Notion arrivent quand tu relies ton compte Google dans Réglages, Ariane sans appareil.
