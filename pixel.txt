@@ -1,6 +1,6 @@
-3
-1.2
-Ariane-Pixel-1.2.apk
+4
+1.3
+Ariane-Pixel-1.3.apk
 160528
-5965509ab662e1ea0b17c298ce35ba66a6069bfa457da391ea7bfdf422d46e38
-Je peux surveiller ton temps d'écran, si tu m'y autorises.
+cc847cb02d335f51d6c5300e54146c24365e48a8c85c480e05a032d951d6db0a
+Demande-moi d'appeler un contact : le numéro s'ouvre ici, prêt à composer.

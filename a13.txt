@@ -1,6 +1,6 @@
-17
-9.7
-Ariane-9.7.apk
-11404543
-03beaaff74f58727fc7c77fc015e03c22e4d6e4462a0e5419ec52800db6f1dae
-Je peux réfléchir avec Gemini, rien que pour toi, et ma page sur ton PC a le même visage que moi. Colle ta clé dans Réglages, Son cerveau en ligne.
+18
+9.8
+Ariane-9.8.apk
+11433215
+9f56781888120b1597a699b0ae4e789d28db3b5c06caddaf86591ab035604ed4
+Réveils, minuteurs, rappels, musique et plusieurs demandes d'un coup. Je cherche sur Internet et je garde une copie de secours chiffrée : règle-la dans Réglages, Copie de secours.
