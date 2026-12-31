@@ -1,6 +1,6 @@
-2
-1.1
+3
+1.2
 Ariane-PC.ps1
-16406
-8d1e7eebe73e65fe8eeda5166d6a4096fdbf340b929a0df03186638a5defa3c4
-Mises à jour automatiques.
+18239
+00cd55cc93186e99e883da92e86782c9d2e552486a20fc6150e6f70016d36eda
+Je tiens Ariane in Chrome à jour.

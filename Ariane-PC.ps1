@@ -115,7 +115,7 @@ function Suivre-Claude([string]$racine) {
 }
 
 # --- les mises à jour : rien n'est remplacé sans la signature d'Ariane ---
-$Version = 2
+$Version = 3
 $Depot = 'https://raw.githubusercontent.com/Lilroums/ariane-app/main/'
 $Cle = '<RSAKeyValue><Modulus>7SnKx6nP5z46Ns9EW0sbZ7EOj1BrVr3FEULBUpG77DXcAXs/+77tkTUwnWjWjeoRm2at0QnJAIsM6v4R9i9Q8J2wpQZB09+lTxpsRb7zpUU3UU3NBAJMTb0MrepeMmeOu3TB15gQg6uISXhbkzpd2QqZVQWfB/Ihbi618Bm1crXpx89L2FcJW3WA6JEwdf2M8yuRJ6hAqoAV2P7LgavcIiuiKkCAsgXWq3k5fuvpyR7ddIfJ8g5ZjBkPyYZRCGF/KNtR4FsO77WZXEe+fxTYaq3TtXnQQFifSGGw9gafa1f5Jrbp+yaymJrcUVTzX+p6Vu+H6CwuzY9l6HL7lV74JQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>'
 function Prendre([string]$nom) {
@@ -132,6 +132,22 @@ function Mettre-A-Jour([string]$cible) {
     $l = [Text.Encoding]::UTF8.GetString($t) -split "`r?`n"; if ($l.Count -lt 6 -or [int]$l[0] -le $Version -or $l[2] -notmatch '^[A-Za-z0-9._-]{1,60}$') { return $false }
     $f = Prendre $l[2]; $h = [Security.Cryptography.SHA256]::Create(); $e = ([BitConverter]::ToString($h.ComputeHash($f)) -replace '-', '').ToLower(); if ($e -ne $l[4]) { return $false }
     $tmp = $cible + '.nouveau'; [IO.File]::WriteAllBytes($tmp, $f); Move-Item $tmp $cible -Force; return $true
+}
+
+# L'extension « Ariane in Chrome » : le dossier est tenu à jour ici, Chrome la recharge seule.
+$Extension = if ($env:ARIANE_CHROME) { $env:ARIANE_CHROME } else { Join-Path ([Environment]::GetFolderPath('UserProfile')) 'Ariane in Chrome' }
+function Tenir-Extension([string]$ou) {
+    $marque = Join-Path $ou 'version.txt'; $ici = 0; if (Test-Path $marque) { $ici = [int]([IO.File]::ReadAllText($marque).Trim()) }
+    $t = Prendre 'chrome.txt'; if (-not (Signee $t ([Text.Encoding]::ASCII.GetString((Prendre 'chrome.txt.sig'))))) { return $false }
+    $l = [Text.Encoding]::UTF8.GetString($t) -split "`r?`n"; if ($l.Count -lt 6 -or [int]$l[0] -le $ici -or $l[2] -notmatch '^[A-Za-z0-9._-]{1,60}$') { return $false }
+    $f = Prendre $l[2]; $h = [Security.Cryptography.SHA256]::Create(); if (([BitConverter]::ToString($h.ComputeHash($f)) -replace '-', '').ToLower() -ne $l[4]) { return $false }
+    Add-Type -AssemblyName System.IO.Compression; [void](New-Item -ItemType Directory -Force $ou); $z = New-Object IO.Compression.ZipArchive (New-Object IO.MemoryStream (,$f)), ([IO.Compression.ZipArchiveMode]::Read)
+    # le manifeste en dernier : c'est lui que Chrome regarde pour se recharger
+    foreach ($e in @($z.Entries | Sort-Object { $_.FullName -eq 'manifest.json' })) {
+        if ($e.FullName -notmatch '^[A-Za-z0-9._-]{1,60}$' -or $e.FullName -match '^\.+$') { continue }
+        $s = $e.Open(); try { $m = New-Object IO.MemoryStream; $s.CopyTo($m); $c = Join-Path $ou $e.FullName; [IO.File]::WriteAllBytes($c + '.nouveau', $m.ToArray()); Move-Item ($c + '.nouveau') $c -Force } finally { $s.Dispose() }
+    }
+    $z.Dispose(); [IO.File]::WriteAllText($marque, $l[0]); return $true
 }
 
 # --- la liaison avec l'A13 ---
@@ -189,7 +205,8 @@ if (-not $jeton) { return }
 $i = 0; $verif = [DateTime]::MinValue
 while ($true) {
     if ($PSCommandPath -and [DateTime]::Now -gt $verif) {
-        $verif = [DateTime]::Now.AddHours(6)
+        $verif = [DateTime]::Now.AddHours(1)
+        try { if (Tenir-Extension $Extension) { Write-Host "Ariane in Chrome est à jour dans : $Extension" } } catch { }
         try { if (Mettre-A-Jour $PSCommandPath) { $ici = Join-Path $Dossier 'Ariane-PC.ps1'; if ((Test-Path $ici) -and $ici -ne $PSCommandPath) { Copy-Item $PSCommandPath $ici -Force }; Write-Host 'Ariane a été mise à jour sur ce PC. Elle redémarre.'; $seul.ReleaseMutex(); $seul.Dispose(); & $PSCommandPath -Mode suite; return } } catch { }
     }
     try { if (-not (Un-Tour $jeton (Etat ($i % 30 -eq 0)))) { if (Test-Path $Lien) { Remove-Item $Lien }; Write-Host "L'A13 a oublié ce PC. Relance Ariane-PC pour le reconnecter."; Start-Sleep 5; return }; Start-Sleep -Milliseconds 1000 } catch { Start-Sleep 5 }
