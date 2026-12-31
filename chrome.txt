@@ -1,6 +1,6 @@
-1
-2.0
+2
+2.1
 Ariane-in-Chrome.zip
-62362
-38fc7da1cf5ef96f2ed7e2389771ab1f0192d1e7222229e8ab4a4a15cf16f57d
-Première version.
+66732
+4b182c690baae4a73299405f6ff8f5178226fb900d8b0fda8c8b5edf52f7c4c5
+Elle se met à jour depuis Chrome, sans programme sur le PC.
