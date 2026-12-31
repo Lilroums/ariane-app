@@ -1,6 +1,6 @@
-22
-9.12
-Ariane-9.12.apk
+23
+9.13
+Ariane-9.13.apk
 11502907
-918000e8d5031e89e5cc0e9b0f1db471a2931963dad722875b127238471cf2bd
-Ariane commence à parler dès la première phrase, au lieu d'attendre toute la réponse.
+435bf93e066cbdef38266cf6efa151b95adcb1bf9e2c7d4a4822783c1b207631
+Elle partage ce qu'elle retient avec Ariane dans Chrome, et apprend ce que tu notes sur ton PC.

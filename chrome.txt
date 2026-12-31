@@ -1,6 +1,6 @@
-6
-2.5
+7
+2.6
 Ariane-in-Chrome.zip
-72094
-dcc79cd3a431578d9a8e10bc3985380119c8038e32f7368c359a5d763e9828a1
-Ariane voit enfin toute la page, l'écran et ce que contiennent les champs. Réponses plus complètes, et les modèles les plus forts d'abord.
+75927
+67b2264ddaa4f24e2033ae98baca55fa6ec41eba366f24a2d4f29aeb341ef333
+Elle a une mémoire : dis « retiens que… ». Tout est dans un dossier « Memoire » lisible dans Obsidian, partagé avec Claude, qui peut aussi lui laisser des demandes.
