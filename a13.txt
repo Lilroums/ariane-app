@@ -1,6 +1,6 @@
-16
-9.6
-Ariane-9.6.apk
-11388088
-0fe659886a40e59e9aa39d3ab4d7c7509921ca888a93ea5f175ee027a9b6e473
-Je lis tes fichiers, je suis tes tâches, et j'ai un nouveau visage. Demande-moi mes tâches.
+17
+9.7
+Ariane-9.7.apk
+11404543
+03beaaff74f58727fc7c77fc015e03c22e4d6e4462a0e5419ec52800db6f1dae
+Je peux réfléchir avec Gemini, rien que pour toi, et ma page sur ton PC a le même visage que moi. Colle ta clé dans Réglages, Son cerveau en ligne.
