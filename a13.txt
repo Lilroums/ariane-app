@@ -1,6 +1,6 @@
-15
-9.5
-Ariane-9.5.apk
-11293880
-8c156300367512d06b51374416182ae16cf31960247848137c255d35b5b0529b
-Je peux avoir jusqu'à trois cerveaux en ligne gratuits, qui se relaient. Regarde mes réglages.
+16
+9.6
+Ariane-9.6.apk
+11388088
+0fe659886a40e59e9aa39d3ab4d7c7509921ca888a93ea5f175ee027a9b6e473
+Je lis tes fichiers, je suis tes tâches, et j'ai un nouveau visage. Demande-moi mes tâches.
