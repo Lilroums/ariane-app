@@ -1,6 +1,6 @@
-14
-9.4
-Ariane-9.4.apk
+15
+9.5
+Ariane-9.5.apk
 11293880
-72de9e126f88ba72b3c14c87e91e56240bf7a2e8efe59666ea67e14c0ab2bc1c
-Je connais la météo, et je peux avoir un cerveau en ligne gratuit. Regarde mes réglages.
+8c156300367512d06b51374416182ae16cf31960247848137c255d35b5b0529b
+Je peux avoir jusqu'à trois cerveaux en ligne gratuits, qui se relaient. Regarde mes réglages.
