@@ -1,6 +1,6 @@
-7
-2.6
+8
+2.7
 Ariane-in-Chrome.zip
-75927
-67b2264ddaa4f24e2033ae98baca55fa6ec41eba366f24a2d4f29aeb341ef333
-Elle a une mémoire : dis « retiens que… ». Tout est dans un dossier « Memoire » lisible dans Obsidian, partagé avec Claude, qui peut aussi lui laisser des demandes.
+77425
+0a3c130dfa98bcce882f33b02f78393b395bbfc8efe8320f4bf8bd1eed7a6cd6
+Elle connaît tes objectifs, les transmet à l'A13 et te pose ses questions une à la fois : dis « pose-moi une question ».

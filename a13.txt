@@ -1,6 +1,6 @@
-23
-9.13
-Ariane-9.13.apk
-11502907
-435bf93e066cbdef38266cf6efa151b95adcb1bf9e2c7d4a4822783c1b207631
-Elle partage ce qu'elle retient avec Ariane dans Chrome, et apprend ce que tu notes sur ton PC.
+24
+9.14
+Ariane-9.14.apk
+11515195
+82504f35e998eac10660183f708a83a48fee2c36b36a342e3c65e962c8b0e27e
+Donne-lui un fichier d'objectifs : elle s'en sert dans le brief, suit tes dates et te pose ses questions une à la fois. Elle trie aussi ton relevé de compte, sans l'envoyer en ligne.
