@@ -1,6 +1,6 @@
-24
-9.14
-Ariane-9.14.apk
-11515195
-82504f35e998eac10660183f708a83a48fee2c36b36a342e3c65e962c8b0e27e
-Donne-lui un fichier d'objectifs : elle s'en sert dans le brief, suit tes dates et te pose ses questions une à la fois. Elle trie aussi ton relevé de compte, sans l'envoyer en ligne.
+25
+9.15
+Ariane-9.15.apk
+11523387
+a9e527b86c5e1c03802bc0d3f44a9380dc05bf125272ea7e8a968fb8bfb73f8f
+Elle suit tes commerces et tes contacts : compte rendu dicté, relance à valider, projet de devis en PDF. Elle fait aussi le bilan du mois à partir de ton relevé.
